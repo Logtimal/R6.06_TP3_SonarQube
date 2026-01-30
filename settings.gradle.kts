@@ -1,0 +1,1 @@
+rootProject.name = "R6.06_SonarQube"
